@@ -8,18 +8,29 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 
+body {
+    min-height: 100vh;
+}
 
+img,
+picture,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button,
 a {
-    margin: 0 $small-sp;
-    text-decoration: none;
-    color: inherit;
-}
-
-img {
-    display: flex;
-}
-
-input {
-    font-family: inherit;
+    -webkit-tap-highlight-color: transparent;
 }

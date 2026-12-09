@@ -1,0 +1,60 @@
+
+@use '../abstract' as *;
+
+// STYLES GENERAUX
+
+body {
+    font-family: $font-primary;
+    font-size: $font-size-base;
+    line-height: 1.6;
+    color: $color-text;
+    background-color: $color-background;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.2;
+    color: $color-primary;
+}
+
+h1 {
+    font-size: $font-size-title;
+}
+
+h2 {
+    font-size: $font-size-large;
+}
+
+h3 {
+    font-size: $font-size-medium;
+}
+
+p {
+    margin-bottom: $spacing-md;
+}
+
+a {
+    color: $color-accent;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+        color: $color-secondary;
+    }
+}
+
+button {
+    cursor: pointer;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+::selection {
+    color: $color-text-inverted;
+    background-color: $color-accent;
+}
