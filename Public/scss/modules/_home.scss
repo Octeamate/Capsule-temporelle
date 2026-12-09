@@ -1,13 +1,79 @@
-@use '../abstract' as *;
+@use '../abstracts' as *;
 
-body {
-    background-color: $color-background;
-    color: $color-text;
-    font-family: $font-primary;
-    font-size: $font-size-base;
+
+.home {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: $spacing-xxl $spacing-md;
+
+    &__hero {
+        text-align: center;
+        padding: $spacing-xxl $spacing-md;
+    }
+
+    &__subtitle {
+        color: $color-accent;
+        font-weight: bold;
+    }
+
+    &__title {
+        margin-bottom: $spacing-lg;
+    }
+
+    &__description {
+        max-width: 650px;
+        margin: 0 auto $spacing-lg;
+        color: $color-text-light;
+    }
+
+    &__actions {
+        display: flex;
+        justify-content: center;
+        gap: $spacing-md;
+        flex-wrap: wrap;
+    }
+
+    &__presentation,
+    &__steps {
+        padding: $spacing-xl 0;
+        text-align: center;
+    }
+
+    &__section-title {
+        margin-bottom: $spacing-lg;
+    }
+
+    &__steps-container {
+        display: flex;
+        justify-content: center;
+        gap: $spacing-lg;
+        flex-wrap: wrap;
+    }
+
+    &__step {
+        background-color: $color-surface;
+        padding: $spacing-lg;
+        border-radius: $radius-medium;
+        box-shadow: $shadow-card;
+        flex: 1;
+        min-width: 220px;
+        max-width: 350px;
+    }
 }
 
-h1, h2, h3 {
-    color: $color-primary;
-    font-family: $font-secondary;
+.button {
+    display: inline-block;
+    padding: $spacing-sm $spacing-lg;
+    border-radius: $radius-medium;
+    font-weight: bold;
+
+    &--primary {
+        background-color: $color-accent;
+        color: $color-text-inverted;
+    }
+
+    &--secondary {
+        background-color: $color-secondary;
+        color: $color-text-inverted;
+    }
 }

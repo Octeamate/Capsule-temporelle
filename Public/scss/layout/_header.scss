@@ -1,0 +1,44 @@
+
+@use '../abstracts' as *;
+
+.header {
+    background-color: $color-primary;
+    color: $color-text-inverted;
+    padding: $spacing-md;
+
+    &__container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: $spacing-md;
+    }
+
+    &__logo {
+        color: $color-text-inverted;
+        font-family: $font-secondary;
+        font-size: $font-size-medium;
+        font-weight: bold;
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        gap: $spacing-lg;
+    }
+
+    &__link {
+        color: $color-text-inverted;
+
+        &:hover {
+            color: $color-lavender;
+        }
+
+        &--button {
+            background-color: $color-accent;
+            padding: $spacing-sm $spacing-md;
+            border-radius: $radius-small;
+        }
+    }
+}

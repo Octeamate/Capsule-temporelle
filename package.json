@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "sass" : "sass --watch public/scss/main.scss public/css/style.css"
+    "sass": "sass --watch public/scss/main.scss public/css/style.css"
   },
   "repository": {
     "type": "git",
@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/Octeamate/Capsule-temporelle/issues"
   },
-  "homepage": "https://github.com/Octeamate/Capsule-temporelle#readme"
+  "homepage": "https://github.com/Octeamate/Capsule-temporelle#readme",
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
 }

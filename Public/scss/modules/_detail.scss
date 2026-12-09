@@ -1,0 +1,76 @@
+
+@use '../abstracts' as *;
+
+.detail {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: $spacing-xxl $spacing-md;
+
+    &__header {
+        margin-bottom: $spacing-xl;
+    }
+
+    &__back {
+        display: inline-block;
+        margin-bottom: $spacing-lg;
+    }
+
+    &__subtitle {
+        color: $color-accent;
+        font-weight: bold;
+    }
+
+    &__title {
+        margin-bottom: $spacing-md;
+    }
+
+    &__badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: $spacing-sm;
+    }
+
+    &__category,
+    &__status {
+        background-color: $color-lavender;
+        padding: $spacing-xs $spacing-md;
+        border-radius: $radius-small;
+        font-size: $font-size-small;
+    }
+
+    &__information,
+    &__content,
+    &__locked {
+        background-color: $color-surface;
+        padding: $spacing-lg;
+        margin-bottom: $spacing-lg;
+        border-radius: $radius-medium;
+        box-shadow: $shadow-card;
+    }
+
+    &__section-title {
+        margin-bottom: $spacing-md;
+    }
+
+    &__metadata-item {
+        margin-bottom: $spacing-sm;
+    }
+
+    &__locked {
+        text-align: center;
+    }
+
+    &__locked-message {
+        color: $color-accent;
+    }
+
+    &__opening-date {
+        font-weight: bold;
+    }
+
+    &__actions {
+        display: flex;
+        gap: $spacing-md;
+        flex-wrap: wrap;
+    }
+}
