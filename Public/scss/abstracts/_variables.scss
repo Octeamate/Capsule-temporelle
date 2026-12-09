@@ -1,0 +1,55 @@
+/////////////// COULEURS ///////////////
+// Couleurs principales
+$color-primary: #292344;      // Vert sauge foncé
+$color-secondary: #263B63;    // Vert sauge clair
+$color-accent: #8C83C6;       // Doré / papier ancien
+
+// Couleurs complémentaires
+$color-blue: #79A9D6;
+$color-lavender: #D8C8F0;
+
+// Couleurs de fond
+$color-background: #F0EDF8;   // Beige clair
+$color-surface: #FFFFFF;
+$color-background-dark: #19172E;     // Blanc
+
+// Couleurs du texte
+$color-text: #29263A;         // Gris foncé
+$color-text-light: #77738A;   // Gris clair
+$color-text-inverted: #FFFFFF;
+
+// États
+$color-success: #6D9273;
+$color-error: #C56B78;
+
+/////////////// TYPOGRAPHIES ///////////////
+// Familles de polices
+$font-primary: Arial, Helvetica, sans-serif;
+$font-secondary: Georgia, "Times New Roman", serif;
+
+// Tailles de texte
+$font-size-small: 0.875rem;
+$font-size-base: 1rem;
+$font-size-medium: 1.25rem;
+$font-size-large: 1.75rem;
+$font-size-title: 2.5rem;
+
+/////////////// ESPACEMENTS ///////////////
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.5rem;
+$spacing-xl: 2rem;
+$spacing-xxl: 3rem;
+
+/////////////// ARRONDIS ///////////////
+$radius-small: 4px;
+$radius-medium: 10px;
+$radius-large: 20px;
+
+/////////////// OMBRES ///////////////
+$shadow-card: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+/////////////// RESPONSIVE ///////////////
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
