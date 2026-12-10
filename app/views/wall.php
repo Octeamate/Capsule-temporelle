@@ -1,4 +1,3 @@
-
 <section class="wall">
 
     <!-- INTRODUCTION -->
@@ -21,8 +20,8 @@
 
         <div class="wall__grid">
 
-            <!-- EXEMPLE DE CAPSULE 1 -->
-            <article class="capsule-card">
+            <!-- CAPSULE 1 -->
+            <article class="capsule-card capsule-card--souvenir">
                 <div class="capsule-card__header">
                     <span class="capsule-card__category">Souvenir</span>
                     <span class="capsule-card__status">Scellée</span>
@@ -32,25 +31,32 @@
                     Un été inoubliable
                 </h3>
 
-                <p class="capsule-card__description">
-                    Un souvenir précieux que je souhaite retrouver
-                    dans quelques années...
+                <p class="capsule-card__author">
+                    Par Camille
+                </p>
+                <p>
+                    Pour : Frank
                 </p>
 
-                <div class="capsule-card__footer">
-                    <p class="capsule-card__author">Par Camille</p>
-                    <p class="capsule-card__date">
-                        Ouverture : 15/08/2030
-                    </p>
-                </div>
+                <p class="capsule-card__date">
+                    Créée le : 15/08/2026
+                </p>
+
+                <p class="capsule-card__date">
+                    Ouverture : 15/08/2030
+                </p>
+
+                <p>
+                    Encore 3ans et 8 mois avant ouverture.
+                </p>
 
                 <a href="index.php?page=detail" class="capsule-card__link">
-                    Découvrir la capsule
+                    Voir la capsule
                 </a>
             </article>
 
-            <!-- EXEMPLE DE CAPSULE 2 -->
-            <article class="capsule-card">
+            <!-- CAPSULE 2 -->
+            <article class="capsule-card capsule-card--objectif">
                 <div class="capsule-card__header">
                     <span class="capsule-card__category">Objectif</span>
                     <span class="capsule-card__status">Scellée</span>
@@ -60,47 +66,176 @@
                     Une promesse pour demain
                 </h3>
 
-                <p class="capsule-card__description">
-                    Un objectif que je me suis fixé et que je souhaite
-                    redécouvrir dans le futur...
+                <p class="capsule-card__author">
+                    Par Alex
                 </p>
 
-                <div class="capsule-card__footer">
-                    <p class="capsule-card__author">Par Alex</p>
-                    <p class="capsule-card__date">
-                        Ouverture : 01/01/2030
-                    </p>
-                </div>
+                <p>
+                    Pour : Thomas
+                </p>
+
+                <p class="capsule-card__date">
+                    Créée le : 01/09/2026
+                </p>
+
+                <p class="capsule-card__date">
+                    Ouverture : 01/01/2030
+                </p>
+
+                <p>
+                    Encore 3ans avant ouverture.
+                </p>
 
                 <a href="index.php?page=detail" class="capsule-card__link">
-                    Découvrir la capsule
+                    Voir la capsule
+                </a>
+
+            </article>
+            <!-- CAPSULE 3 -->
+            <article class="capsule-card capsule-card--humour">
+                <div class="capsule-card__header">
+                    <span class="capsule-card__category">Humour</span>
+                    <span class="capsule-card__status">Ouverte</span>
+                </div>
+
+                <h3 class="capsule-card__title">
+                    Message
+                </h3>
+
+                <p class="capsule-card__author">
+                    Par Morgan
+                </p>
+
+                <p>
+                    Pour : Emma
+                </p>
+
+                <p class="capsule-card__date">
+                    Créée le : 10/01/2025
+                </p>
+
+                <p class="capsule-card__date">
+                    Ouverture : 10/01/2026
+                </p>
+
+                <p class="capsule-card__description">
+                    Si tu lis ce message, c'est que tu as enfin appris
+                    à plier tes chaussettes correctement. Félicitations !
+                </p>
+
+                <a href="index.php?page=detail" class="capsule-card__link">
+                    Voir la capsule
                 </a>
             </article>
 
-            <!-- EXEMPLE DE CAPSULE 3 -->
-            <article class="capsule-card">
+
+            <!-- CAPSULE 4 -->
+            <article class="capsule-card capsule-card--défi">
                 <div class="capsule-card__header">
-                    <span class="capsule-card__category">Message</span>
+                    <span class="capsule-card__category">Défi</span>
                     <span class="capsule-card__status">Scellée</span>
                 </div>
 
                 <h3 class="capsule-card__title">
-                    À mon futur moi
+                    Ose réaliser tes rêves
                 </h3>
 
-                <p class="capsule-card__description">
-                    Quelques mots à relire lorsque le temps aura passé...
+                <p class="capsule-card__author">
+                    Par Julie
                 </p>
 
-                <div class="capsule-card__footer">
-                    <p class="capsule-card__author">Par Morgan</p>
-                    <p class="capsule-card__date">
-                        Ouverture : 12/06/2032
-                    </p>
-                </div>
+                <p>
+                    Pour : Lucas
+                </p>
+
+                <p class="capsule-card__date">
+                    Créée le : 05/11/2026
+                </p>
+
+                <p class="capsule-card__date">
+                    Ouverture : 05/11/2028
+                </p>
+
+                <p>
+                    Encore 1an et 11 mois avant ouverture.
+                </p>
 
                 <a href="index.php?page=detail" class="capsule-card__link">
-                    Découvrir la capsule
+                    Voir la capsule
+                </a>
+            </article>
+
+            <!-- CAPSULE 5 -->
+            <article class="capsule-card capsule-card--souvenir">
+                <div class="capsule-card__header">
+                    <span class="capsule-card__category">Souvenir</span>
+                    <span class="capsule-card__status">Ouverte</span>
+                </div>
+
+                <h3 class="capsule-card__title">
+                    Nos premiers pas
+                </h3>
+
+                <p class="capsule-card__author">
+                    Par Sarah
+                </p>
+
+                <p>
+                    Pour : Hugo
+                </p>
+
+                <p class="capsule-card__date">
+                    Créée le : 01/06/2024
+                </p>
+
+                <p class="capsule-card__date">
+                    Ouverture : 01/06/2026
+                </p>
+
+                <p class="capsule-card__description">
+                    Je me souviens encore de notre première aventure.
+                    J'espère que tu souris en relisant ces mots !
+                </p>
+
+                <a href="index.php?page=detail" class="capsule-card__link">
+                    Voir la capsule
+                </a>
+            </article>
+
+            <!-- CAPSULE 6 -->
+            <article class="capsule-card capsule-card--objectif">
+                <div class="capsule-card__header">
+                    <span class="capsule-card__category">Objectif</span>
+                    <span class="capsule-card__status">Ouverte</span>
+                </div>
+
+                <h3 class="capsule-card__title">
+                    Un nouveau départ
+                </h3>
+
+                <p class="capsule-card__author">
+                    Par Nathan
+                </p>
+
+                <p>
+                    Pour : Chloé
+                </p>
+
+                <p class="capsule-card__date">
+                    Créée le : 01/01/2025
+                </p>
+
+                <p class="capsule-card__date">
+                    Ouverture : 01/01/2026
+                </p>
+
+                <p class="capsule-card__description">
+                    J'espère que tu as atteint les objectifs que tu
+                    t'étais fixés. Continue à croire en toi !
+                </p>
+
+                <a href="index.php?page=detail" class="capsule-card__link">
+                    Voir la capsule
                 </a>
             </article>
 

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="La Capsule temporelle : créez et partagez vos souvenirs pour le futur.">
     <title><?= htmlspecialchars($title ?? 'La Capsule temporelle') ?></title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 

@@ -1,4 +1,3 @@
-
 <section class="form-page">
 
     <!-- INTRODUCTION -->
@@ -33,8 +32,7 @@
                     class="capsule-form__input"
                     placeholder="Exemple : Un souvenir inoubliable"
                     maxlength="100"
-                    required
-                >
+                    required>
             </div>
 
             <!-- CATEGORIE -->
@@ -43,12 +41,7 @@
                     Catégorie
                 </label>
 
-                <select
-                    id="category"
-                    name="category"
-                    class="capsule-form__select"
-                    required
-                >
+                <select id="category" name="category" class="capsule-form__select" r equired>
                     <option value="">Choisissez une catégorie</option>
                     <option value="souvenir">Souvenir</option>
                     <option value="message">Message</option>
@@ -70,8 +63,15 @@
                     class="capsule-form__input"
                     placeholder="Exemple : Camille"
                     maxlength="50"
-                    required
-                >
+                    required>
+            </div>
+
+            <!-- DESTINATAIRE -->
+            <div class="capsule-form__group">
+                <label for="recipient" class="capsule-form__label">
+                    Destinataire
+                </label>
+                <input type="text" id="recipient" name="recipient" class="capsule-form__input" placeholder="Exemple : Alex" maxlength="50" required>
             </div>
 
             <!-- CONTENU -->
@@ -86,8 +86,7 @@
                     class="capsule-form__textarea"
                     placeholder="Écrivez votre message pour le futur..."
                     rows="8"
-                    required
-                ></textarea>
+                    required></textarea>
             </div>
 
             <!-- DATE D'OUVERTURE -->
@@ -101,8 +100,7 @@
                     id="opening_date"
                     name="opening_date"
                     class="capsule-form__input"
-                    required
-                >
+                    required>
 
                 <p class="capsule-form__help">
                     Choisissez une date future à laquelle votre message
@@ -114,15 +112,13 @@
             <div class="capsule-form__actions">
                 <button
                     type="submit"
-                    class="button button--primary"
-                >
+                    class="button button--primary">
                     Sceller ma capsule
                 </button>
 
                 <a
                     href="index.php?page=wall"
-                    class="button button--secondary"
-                >
+                    class="button button--secondary">
                     Annuler
                 </a>
             </div>

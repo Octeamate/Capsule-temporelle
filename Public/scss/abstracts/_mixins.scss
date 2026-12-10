@@ -1,0 +1,8 @@
+@use 'variables' as *;
+
+@mixin surface-card($padding: $spacing-lg) {
+    background-color: $color-surface;
+    padding: $padding;
+    border-radius: $radius-medium;
+    box-shadow: $shadow-card;
+}

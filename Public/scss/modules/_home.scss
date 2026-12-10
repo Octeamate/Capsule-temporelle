@@ -51,10 +51,7 @@
     }
 
     &__step {
-        background-color: $color-surface;
-        padding: $spacing-lg;
-        border-radius: $radius-medium;
-        box-shadow: $shadow-card;
+        @include surface-card;
         flex: 1;
         min-width: 220px;
         max-width: 350px;

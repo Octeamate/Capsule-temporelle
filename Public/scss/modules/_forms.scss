@@ -1,4 +1,3 @@
-
 @use '../abstracts' as *;
 
 .form-page {
@@ -25,10 +24,7 @@
     }
 
     &__content {
-        background-color: $color-surface;
-        padding: $spacing-xl;
-        border-radius: $radius-medium;
-        box-shadow: $shadow-card;
+        @include surface-card($spacing-xl);
     }
 }
 
@@ -65,5 +61,18 @@
 
     &__actions {
         margin-top: $spacing-lg;
+    }
+}
+
+@media (max-width: $breakpoint-tablet) {
+    .capsule-form__actions {
+        display: flex;
+        flex-direction: column;
+        gap: $spacing-md;
+
+        .button {
+            width: 100%;
+            text-align: center;
+        }
     }
 }

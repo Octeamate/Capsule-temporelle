@@ -73,4 +73,20 @@
     &__link {
         font-weight: bold;
     }
+
+    &--souvenir {
+        border-top: 4px solid $color-accent;
+    }
+
+    &--objectif {
+        border-top: 4px solid $color-blue;
+    }
+
+    &--humour {
+        border-top: 4px solid $color-lavender;
+    }
+
+    &--defi {
+        border-top: 4px solid $color-success;
+    }
 }
